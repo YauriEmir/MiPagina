@@ -1,10 +1,7 @@
-NOMBRE DEL ALUMNO: Juan Vargas Daniel
+﻿NOMBRE DEL ALUMNO: Yauri victor EC
 INSTITUCIÓN: IESTP Arturo Sabroso Montoya
 CURSO: Taller de Programación Distribuida
-PROYECTO: Página Web Interactiva - Tienda "Urban Kicks"
-
-DESCRIPCIÓN:
-Sitio web e-commerce dedicado a la venta de zapatillas urbanas. Permite visualizar productos, gestionar cantidades de compra con precios dinámicos y solicitar cotizaciones.
+PROYECTO: Página Web Interactiva - Tienda "Gaming"
 
 FUNCIONALIDADES JAVASCRIPT IMPLEMENTADAS (4 EN TOTAL):
 1. Cambio de Tema (Claro/Oscuro): Permite al usuario alternar los colores de la web.
