@@ -1,0 +1,156 @@
+:root {
+    --bg-color: #ffffff;
+    --text-color: #333333;
+    --primary-color: #e74c3c; /* Rojo Urban */
+    --card-bg: #f9f9f9;
+    --header-bg: #1a1a1a;
+    --header-text: #ffffff;
+    --oferta-color: #27ae60; /* Verde */
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0; padding: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: 0.3s;
+}
+
+/* --- ANIMACIONES (BONUS +0.5 Pts) --- */
+@keyframes aparecer {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+header {
+    background-color: var(--header-bg);
+    color: var(--header-text);
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white; text-decoration: none; margin-left: 20px; font-weight: bold;
+}
+nav a:hover { color: var(--primary-color); }
+
+.btn-tema {
+    background: none; border: 1px solid #777; color: white;
+    padding: 5px 10px; cursor: pointer; border-radius: 5px;
+}
+
+/* HERO OPTIMIZADO PARA PORTADA PNG */
+.hero {
+    background-color: #000000; /* Fondo negro sólido */
+    padding: 30px 5%;
+    display: flex; align-items: center; justify-content: center;
+    text-align: center;
+}
+
+.img-hero-principal {
+    max-width: 100%; height: auto; display: block;
+    margin: 0 auto 20px auto; 
+    animation: aparecer 1.5s ease-out; /* Animación de entrada */
+    /* Resplandor sutil para que destaque sobre el negro */
+    filter: drop-shadow(0 0 10px rgba(231, 76, 60, 0.5)); 
+}
+
+.btn-principal {
+    background-color: var(--primary-color); color: white;
+    padding: 10px 25px; text-decoration: none; border-radius: 25px;
+    font-weight: bold; display: inline-block; margin-top: 5px;
+}
+
+.seccion-contenido { padding: 40px 5%; text-align: center; }
+.aviso-mayorista { color: var(--oferta-color); font-weight: bold; margin-bottom: 20px; font-size: 1.1rem; }
+
+.contenedor-tarjetas {
+    display: flex; justify-content: center; gap: 25px; flex-wrap: wrap;
+}
+
+.card {
+    background-color: var(--card-bg); padding: 20px;
+    border-radius: 12px; width: 300px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    display: flex; flex-direction: column; justify-content: space-between;
+}
+.card:hover { transform: translateY(-5px); }
+
+.img-producto {
+    width: 100%; height: 220px; object-fit: cover; border-radius: 8px; margin-bottom: 10px;
+}
+
+.detalle { font-size: 0.9rem; color: #666; margin-bottom: 10px; }
+
+/* Precios */
+.precios-info { background: #eee; padding: 10px; border-radius: 5px; margin-bottom: 10px; }
+.precios-info p { margin: 5px 0; font-size: 0.95rem; }
+.texto-oferta { color: var(--oferta-color); font-weight: bold; }
+
+/* Contador */
+.contador-wrapper {
+    display: flex; justify-content: center; align-items: center; gap: 15px; margin-bottom: 15px;
+}
+.contador-wrapper button {
+    background: var(--header-bg); color: white; border: none;
+    width: 35px; height: 35px; border-radius: 50%; cursor: pointer; font-size: 1.2rem;
+}
+.numero-contador { font-size: 1.3rem; font-weight: bold; width: 30px; }
+
+/* Total */
+.total-card { font-size: 1.1rem; margin-bottom: 15px; border-top: 1px solid #ddd; padding-top: 10px; }
+
+.btn-comprar {
+    background-color: var(--primary-color); color: white; border: none;
+    padding: 12px; border-radius: 5px; cursor: pointer; font-weight: bold; width: 100%;
+}
+.btn-comprar:hover { opacity: 0.9; }
+
+/* Formulario */
+.seccion-formulario {
+    max-width: 500px; margin: 50px auto; padding: 30px;
+    background: var(--card-bg); border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.grupo-input { margin-bottom: 15px; text-align: left; }
+.grupo-input label { display: block; margin-bottom: 5px; font-weight: bold; }
+.grupo-input input {
+    width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box;
+}
+.btn-enviar {
+    background-color: var(--header-bg); color: white; border: none;
+    padding: 12px 30px; cursor: pointer; border-radius: 5px; width: 100%; font-size: 1rem;
+}
+
+/* ESTILOS FAQ (BONUS +1 Pt) */
+.seccion-faq {
+    max-width: 600px; margin: 40px auto; padding: 0 20px; text-align: center;
+}
+.faq-item { margin-bottom: 10px; border-bottom: 1px solid #ccc; }
+.faq-pregunta {
+    background: none; border: none; width: 100%; text-align: left;
+    padding: 15px; font-size: 1.1rem; font-weight: bold; cursor: pointer;
+    color: var(--text-color); display: flex; justify-content: space-between;
+}
+.faq-respuesta {
+    display: none; padding: 10px 15px; text-align: left;
+    color: var(--primary-color); background-color: var(--card-bg);
+}
+.mostrar-respuesta { display: block; animation: aparecer 0.5s; }
+
+footer { background-color: var(--header-bg); color: #ccc; text-align: center; padding: 30px; margin-top: 50px; }
+
+/* Modo Oscuro */
+body.modo-oscuro {
+    --bg-color: #121212; --text-color: #f0f0f0;
+    --card-bg: #1f1f1f; --header-bg: #000000;
+}
+.modo-oscuro .precios-info { background: #2c2c2c; }
+.modo-oscuro .detalle { color: #aaa; }
+
+@media (max-width: 768px) {
+    header { flex-direction: column; gap: 10px; }
+    .contenedor-tarjetas { flex-direction: column; align-items: center; }
+}

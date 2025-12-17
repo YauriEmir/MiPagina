@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming Perifericos | Tienda de Perifericos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Gaming Perifericos</div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Colección</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+        <button id="btn-tema" class="btn-tema">🌙</button>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <img src="imagenes/portada1.png" alt="Portada Urban Kicks" class="img-hero-principal">
+            
+            <a href="#productos" class="btn-principal">Ver Ofertas</a>
+        </div>
+    </section>
+
+    <section id="productos" class="seccion-contenido">
+        <h2>Catálogo Exclusivo</h2>
+        <p class="aviso-mayorista">🔥 ¡Descuento Mayorista en Perifericos! 🔥</p>
+        
+        <div class="contenedor-tarjetas">
+            
+            <div class="card" id="prod1" data-menor="350" data-mayor="280">
+                <img src="imagenes/images.png" alt="Onitsuka Tiger Mexico 66" class="img-producto">
+                <h3>Mouse Logitech g502 hero</h3>
+                <p class="detalle">mouse gaming logitech 25600 dpi con 11 botones</p>
+                
+                <div class="precios-info">
+                    <p>Unitario: <strong>S/ 350.00</strong></p>
+                    <p class="texto-oferta">Mayorista: S/ 280.00</p>
+                </div>
+
+                <div class="contador-wrapper">
+                    <button onclick="actualizarPedido('prod1', 'cant1', -1)">-</button>
+                    <span id="cant1" class="numero-contador">0</span>
+                    <button onclick="actualizarPedido('prod1', 'cant1', 1)">+</button>
+                </div>
+                
+                <div class="total-card">
+                    Total: S/ <span id="total-prod1">0.00</span>
+                </div>
+                <button class="btn-comprar">Añadir al Carrito</button>
+            </div>
+
+            <div class="card" id="prod2" data-menor="850" data-mayor="720">
+                <img src="imagenes/teclado.png" alt="Teclado Logitech tamaño 100%" class="img-producto">
+                <h3>Teclado Logitech tamaño 100%</h3>
+                <p class="detalle">Teclado mecánico con retroiluminación RGB.</p>
+                
+                <div class="precios-info">
+                    <p>Unitario: <strong>S/ 850.00</strong></p>
+                    <p class="texto-oferta">Mayorista: S/ 720.00</p>
+                </div>
+
+                <div class="contador-wrapper">
+                    <button onclick="actualizarPedido('prod2', 'cant2', -1)">-</button>
+                    <span id="cant2" class="numero-contador">0</span>
+                    <button onclick="actualizarPedido('prod2', 'cant2', 1)">+</button>
+                </div>
+
+                <div class="total-card">
+                    Total: S/ <span id="total-prod2">0.00</span>
+                </div>
+                <button class="btn-comprar">Añadir al Carrito</button>
+            </div>
+
+            <div class="card" id="prod3" data-menor="450" data-mayor="390">
+                <img src="imagenes/audifonos.png" alt="Nike Tiempo Ronaldinho" class="img-producto">
+                <h3>Audifonos inalambricos logitech</h3>
+                <p class="detalle">Magia pura en competitivo y clase mundial.</p>
+                
+                <div class="precios-info">
+                    <p>Unitario: <strong>S/ 450.00</strong></p>
+                    <p class="texto-oferta">Mayorista: S/ 390.00</p>
+                </div>
+
+                <div class="contador-wrapper">
+                    <button onclick="actualizarPedido('prod3', 'cant3', -1)">-</button>
+                    <span id="cant3" class="numero-contador">0</span>
+                    <button onclick="actualizarPedido('prod3', 'cant3', 1)">+</button>
+                </div>
+
+                <div class="total-card">
+                    Total: S/ <span id="total-prod3">0.00</span>
+                </div>
+                <button class="btn-comprar">Añadir al Carrito</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contacto" class="seccion-formulario">
+        <h2>Contacto Mayorista</h2>
+        <p>¿Quieres cotizar un lote grande? Escríbenos.</p>
+        <form id="formSuscripcion">
+            <div class="grupo-input">
+                <label>Empresa / Nombre:</label>
+                <input type="text" id="nombre" placeholder="Tu nombre">
+            </div>
+            <div class="grupo-input">
+                <label>Email Corporativo:</label>
+                <input type="email" id="email" placeholder="contacto@empresa.com">
+            </div>
+            <button type="submit" class="btn-enviar">Solicitar Cotización</button>
+            <p id="mensaje-validacion" class="mensaje"></p>
+        </form>
+    </section>
+
+    <section class="seccion-faq">
+        <h2>Preguntas Frecuentes</h2>
+        
+        <div class="faq-item">
+            <button class="faq-pregunta" onclick="toggleRespuesta('resp1')">
+                ¿Hacen envíos a provincia? <i class="fas fa-chevron-down"></i>
+            </button>
+            <p id="resp1" class="faq-respuesta">¡Sí! Enviamos a todo el Perú por Marvisur y Shalom con seguro incluido.</p>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-pregunta" onclick="toggleRespuesta('resp2')">
+                ¿Tienen tienda física? <i class="fas fa-chevron-down"></i>
+            </button>
+            <p id="resp2" class="faq-respuesta">Por el momento somos una tienda 100% online para ofrecerte los mejores precios del mercado.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Desarrollado por: <strong>Victor Emilio Yauri Castañeda</strong> &copy; 2025</p>
+        <p>IESTP Arturo Sabroso Montoya</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
